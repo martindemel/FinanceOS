@@ -1,0 +1,320 @@
+src/components/dashboard/statements-grid.tsx
+  61e9842973b6d38f 3,55-61,73-75
+  5140091fb515dfb9 1-2,4-54,62-72,76-203
+src/lib/finance/valuation.ts
+  5140091fb515dfb9 1-311
+src/components/report/report-document.tsx
+  c70ac56c3150979a 64-102,115-116,122-123,134,137-138,144-147,150,154-156,159,162-164,168-170,175-212,214-224,226,242-245,247,253,290,296,303,311,313,316-317,323,332,334,338,340,344,346,351-368,371,377-379,381,386,389,392-394,396,401-402
+  5140091fb515dfb9 1-63,103-114,117-121,124-133,135-136,139-143,148-149,151-153,157-158,160-161,165-167,171-174,213,225,227-241,246,248-252,254-289,291-295,297-302,304-310,312,314-315,318-322,324-331,333,335-337,339,341-343,345,347-350,369-370,372-376,380,382-385,387-388,390-391,395,397-400,403-413
+src/components/ui/input-group.tsx
+  b61f663d2ef7958a 1-158
+src/lib/sec.ts
+  5140091fb515dfb9 1-291
+src/components/dashboard/request-log.tsx
+  5140091fb515dfb9 1-108
+src/components/ui/skeleton.tsx
+  b61f663d2ef7958a 1-13
+src/hooks/use-analysis.ts
+  5140091fb515dfb9 1-21
+docker-compose.yml
+  5140091fb515dfb9 1-18
+src/components/ui/command.tsx
+  5140091fb515dfb9 59-63
+src/components/dashboard/shortcuts-dialog.tsx
+  5140091fb515dfb9 1-66
+src/components/charts/margin-small-multiples.tsx
+  5140091fb515dfb9 1-85
+src/components/ui/collapsible.tsx
+  b61f663d2ef7958a 1-21
+src/components/charts/dcf-sensitivity.tsx
+  5140091fb515dfb9 1-79
+src/app/api/analyze/route.ts
+  5140091fb515dfb9 1-230
+src/components/dashboard/news-strip.tsx
+  5140091fb515dfb9 1-36
+.gitignore
+  5140091fb515dfb9 35-38
+  b61f663d2ef7958a 46-63
+src/prompts/06_thesis.md
+  5140091fb515dfb9 1-51
+src/components/dashboard/header.tsx
+  5140091fb515dfb9 1-223
+src/lib/analysis.ts
+  5140091fb515dfb9 1-65
+src/lib/finance/peers.ts
+  5140091fb515dfb9 1-19
+src/components/dashboard/command-palette.tsx
+  5140091fb515dfb9 1-171
+scripts/setup-env.mjs
+  5140091fb515dfb9 1-18
+src/components/ui/scroll-area.tsx
+  b61f663d2ef7958a 1-55
+src/app/page.tsx
+  5140091fb515dfb9 1-3,5-32
+src/prompts/05_quality.md
+  5140091fb515dfb9 1-39
+src/components/charts/peer-multiples.tsx
+  5140091fb515dfb9 1-116
+src/lib/finance/quality.ts
+  5140091fb515dfb9 1-163
+src/components/dashboard/prompts-panel.tsx
+  5140091fb515dfb9 1-84
+src/prompts/02_story.md
+  5140091fb515dfb9 1-31
+src/components/ui/label.tsx
+  b61f663d2ef7958a 1-20
+src/lib/ingest.ts
+  5140091fb515dfb9 1-61
+src/components/ui/sheet.tsx
+  b61f663d2ef7958a 1-138
+src/components/ui/table.tsx
+  b61f663d2ef7958a 1-116
+src/lib/report/data.ts
+  5140091fb515dfb9 1-85
+src/app/report/report.css
+  c70ac56c3150979a 56-68
+  5140091fb515dfb9 1-55
+next.config.ts
+  5140091fb515dfb9 4-13
+src/components/ui/card.tsx
+  b61f663d2ef7958a 1-103
+src/app/globals.css
+  5140091fb515dfb9 3,11-50,54-139,143-203,210-213,215,217-220,222-228
+src/components/dashboard/peer-toggle.tsx
+  5140091fb515dfb9 1-49
+src/components/charts/segment-revenue.tsx
+  5140091fb515dfb9 1-35
+src/components/ui/hover-card.tsx
+  b61f663d2ef7958a 1-51
+src/lib/market.ts
+  5140091fb515dfb9 1-215
+src/lib/ai/anthropic.ts
+  5140091fb515dfb9 1-60
+src/lib/mdna.ts
+  5140091fb515dfb9 1-51
+src/components/dashboard/ai-tabs.tsx
+  5140091fb515dfb9 1-26,36-180,184-185,187-189,191-199,209-232,236-309
+  61e9842973b6d38f 27-35,181-183,186,190,200-208,233-235
+src/components/ui/alert-dialog.tsx
+  b61f663d2ef7958a 1-187
+src/components/ui/toggle.tsx
+  b61f663d2ef7958a 1-45
+src/app/actions/env.ts
+  5140091fb515dfb9 1-109
+src/lib/finance/fcf.ts
+  5140091fb515dfb9 1-71
+src/app/setup/page.tsx
+  5140091fb515dfb9 1-27
+src/app/api/report/pptx/route.ts
+  5140091fb515dfb9 1-280
+src/lib/xbrl.ts
+  5140091fb515dfb9 1-555
+src/components/charts/capital-allocation.tsx
+  5140091fb515dfb9 1-84
+package.json
+  5140091fb515dfb9 2-3,9-11,14,16-18,21-24,27-31,34-37,39,41-44,48,56-67
+.dockerignore
+  5140091fb515dfb9 1-13
+Dockerfile
+  5140091fb515dfb9 1-72
+src/components/dashboard/ticker-search.tsx
+  5140091fb515dfb9 1-53
+src/components/ui/input.tsx
+  b61f663d2ef7958a 1-20
+src/prompts/03_risks.md
+  5140091fb515dfb9 1-35
+src/components/charts/expense-mix.tsx
+  5140091fb515dfb9 1-73
+src/components/charts/quality-flags.tsx
+  5140091fb515dfb9 1-40
+src/components/dashboard/kpi-row.tsx
+  61e9842973b6d38f 13,63,71,79,87,95,103,126
+  5140091fb515dfb9 1-12,14-62,64-70,72-78,80-86,88-94,96-102,104-125,127-160
+src/components/num.tsx
+  5140091fb515dfb9 1-97
+src/components/ui/separator.tsx
+  b61f663d2ef7958a 1-25
+src/components/charts/returns-profile.tsx
+  5140091fb515dfb9 1-76
+src/components/charts/multiples-band.tsx
+  5140091fb515dfb9 1-65
+src/app/api/filings/route.ts
+  5140091fb515dfb9 1-14
+src/lib/finance/ratios.ts
+  5140091fb515dfb9 1-170
+src/components/ui/dialog.tsx
+  b61f663d2ef7958a 1-160
+src/app/api/cache/reset/route.ts
+  5140091fb515dfb9 1-8
+src/stores/ui-store.ts
+  5140091fb515dfb9 1-31,33-64,73-108
+  61e9842973b6d38f 32,65-72
+src/components/providers/query-provider.tsx
+  5140091fb515dfb9 1-20
+src/prompts/01_yoy_drivers.md
+  5140091fb515dfb9 1-27
+src/components/dashboard/dashboard-shell.tsx
+  61e9842973b6d38f 118-120,132-134,142-146,149-152,158-161,164-167,172-175,179,187-189,194-197,204-205,218-221
+  5140091fb515dfb9 1-19,21-117,121-131,135-141,147-148,153-157,162-163,168-171,176-178,190-193,198-203,206-217,222-267
+  49da2a91c7f270c1 20,180-186
+src/app/api/report/pdf/route.ts
+  5140091fb515dfb9 1-49
+src/components/charts/chart-card.tsx
+  5140091fb515dfb9 1-34
+src/components/ui/progress.tsx
+  b61f663d2ef7958a 1-83
+src/components/providers/theme-provider.tsx
+  5140091fb515dfb9 1-6
+src/lib/finance/capital_allocation.ts
+  5140091fb515dfb9 1-82
+src/components/dashboard/capital-card.tsx
+  61e9842973b6d38f 3,17-19,24-28,32,41,47,59
+  5140091fb515dfb9 1-2,4-16,20-23,29-31,33-40,42-46,48-58,60-62
+src/components/ui/drawer.tsx
+  b61f663d2ef7958a 1-134
+src/lib/format.ts
+  5140091fb515dfb9 1-99
+src/lib/ai/build-context.ts
+  5140091fb515dfb9 1-68
+src/lib/puppeteer.ts
+  5140091fb515dfb9 1-44
+src/components/ui/textarea.tsx
+  b61f663d2ef7958a 1-18
+src/app/api/ticker-search/route.ts
+  5140091fb515dfb9 1-11
+src/lib/news.ts
+  5140091fb515dfb9 1-146
+src/prompts/04_valuation.md
+  5140091fb515dfb9 1-47
+src/app/api/analysis/route.ts
+  5140091fb515dfb9 1-19
+src/components/charts/revenue-trend.tsx
+  5140091fb515dfb9 1-133
+src/components/dashboard/thesis-card.tsx
+  5140091fb515dfb9 1-4,6-27,29-34,41-54,56-98,114-164
+  61e9842973b6d38f 5,28,35-40,55,99-113
+src/lib/cache.ts
+  5140091fb515dfb9 1-76
+src/components/charts/operating-waterfall.tsx
+  5140091fb515dfb9 1-110
+src/components/charts/income-sankey.tsx
+  49da2a91c7f270c1 1-185
+src/components/ui/alert.tsx
+  b61f663d2ef7958a 1-76
+src/components/ui/badge.tsx
+  b61f663d2ef7958a 1-52
+src/components/ui/slider.tsx
+  b61f663d2ef7958a 1-52
+src/components/setup-form.tsx
+  5140091fb515dfb9 1-194
+src/app/report/page.tsx
+  5140091fb515dfb9 1-23
+src/components/dashboard/valuation-card.tsx
+  61e9842973b6d38f 2,9,30-36,42-44,53,58,63,68-74,79
+  5140091fb515dfb9 1,3-8,10-29,37-41,45-52,54-57,59-62,64-67,75-78,80-86
+src/prompts/index.ts
+  5140091fb515dfb9 1-23
+src/components/charts/fcf-bridge.tsx
+  5140091fb515dfb9 1-92
+src/app/charts/[chart]/page.tsx
+  5140091fb515dfb9 1-77
+src/lib/finance/helpers.ts
+  5140091fb515dfb9 1-48
+src/app/layout.tsx
+  5140091fb515dfb9 2,4-7,9-10,12,18,22-23,28,32-33,35-52
+src/components/ui/tabs.tsx
+  5140091fb515dfb9 18-85
+README.md
+  b61f663d2ef7958a 1,3,5,9,11-23,25,27-32,34,37-38,41-45,47-52,54-57,62,73-79,81-90,92,95-96,100,102,104,106,108-111,113,119-121,123,129,141,164,168,170-172,176,178
+  5140091fb515dfb9 7-8,10,24,26,33,35-36,46,53,59-61,63-67,69-72,80,91,93-94,97-99,101,103,105,107,112,114-118,122,124-128,130-140,142-145,147-158,160,162,166,174
+src/components/dashboard/dcf-card.tsx
+  5140091fb515dfb9 1-2,4-18,22-27,38-40,47-79,81-90,92-94
+  61e9842973b6d38f 3,19-21,28-37,41-46,80,91
+src/app/api/logs/route.ts
+  5140091fb515dfb9 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "738c0f1f4d7f8266617122dc4885e6147136b289",
+  "prompts": {
+    "3a99862aa277a9de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb4ab0ae-413e-4e6a-aea4-1894ea6c3ca7",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Martin Demel",
+      "messages": [],
+      "total_additions": 86,
+      "total_deletions": 0,
+      "accepted_lines": 81,
+      "overriden_lines": 1
+    },
+    "49da2a91c7f270c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "45aa46a7-d363-4476-b438-57ab61becb87",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Martin Demel",
+      "messages": [],
+      "total_additions": 195,
+      "total_deletions": 2,
+      "accepted_lines": 193,
+      "overriden_lines": 0
+    },
+    "5140091fb515dfb9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f9490665-83fb-437a-a385-4bcf59be3bae",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Martin Demel",
+      "messages": [],
+      "total_additions": 8780,
+      "total_deletions": 568,
+      "accepted_lines": 8173,
+      "overriden_lines": 0
+    },
+    "61e9842973b6d38f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5de461ed-29be-4a65-842a-6da0209a140c",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Martin Demel",
+      "messages": [],
+      "total_additions": 201,
+      "total_deletions": 72,
+      "accepted_lines": 177,
+      "overriden_lines": 0
+    },
+    "b61f663d2ef7958a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dc73dc18-cd67-4694-91be-d630704e6e57",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Martin Demel",
+      "messages": [],
+      "total_additions": 1635,
+      "total_deletions": 59,
+      "accepted_lines": 1633,
+      "overriden_lines": 0
+    },
+    "c70ac56c3150979a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "691e6bf0-0cc4-419e-a35e-d66b8e067464",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Martin Demel",
+      "messages": [],
+      "total_additions": 238,
+      "total_deletions": 189,
+      "accepted_lines": 175,
+      "overriden_lines": 0
+    }
+  }
+}
