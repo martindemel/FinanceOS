@@ -32,6 +32,10 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# on-disk cache (XBRL + AI outputs)
+/cache/
 
 # vercel
 .vercel
@@ -39,3 +43,21 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local dashboard launcher / runtime
+.dashboard.log
+.dashboard.pid
+*.app/
+
+# editor / OS
+.idea/
+.vscode/
+Thumbs.db
+
+# internal build / agent context (not for public repo)
+CLAUDE.md
+AGENTS.md
+.claude/
+docs/AGENT-ERROR-PATTERNS.md
+docs/GOLDEN-RULES.md
+FINAL_BUILD_PROMPT.md

@@ -1,0 +1,68 @@
+@page {
+  size: A4 portrait;
+  margin: 14mm 14mm 14mm 14mm;
+}
+
+html, body {
+  background: #FFFFFF !important;
+  color: #1A1A1A;
+}
+
+.page {
+  page-break-after: always;
+  break-after: page;
+  display: flex;
+  flex-direction: column;
+  padding-top: 0.25rem;
+  /* A4 portrait content area (297mm tall − 28mm margin = 269mm); leave a safety margin of 6mm */
+  min-height: 263mm;
+}
+
+.page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+.report-accent {
+  background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+  color: white;
+}
+
+.report-kicker {
+  text-transform: uppercase;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: #2563EB;
+}
+
+.report-h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.report-h2 { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
+.report-body { font-size: 10.5px; line-height: 1.55; color: #1A1A1A; }
+.report-caption { font-size: 8.5px; color: #6B7280; letter-spacing: 0.02em; }
+
+.tabular-nums { font-variant-numeric: tabular-nums; font-family: "Geist Mono", ui-monospace, monospace; }
+
+/* Constrain prose sizes for print density */
+.prose { color: #1A1A1A; }
+.prose h1 { font-size: 16px; }
+.prose h2 { font-size: 13.5px; font-weight: 600; margin-top: 0.75rem; margin-bottom: 0.25rem; }
+.prose h3 { font-size: 11.5px; font-weight: 600; margin-top: 0.5rem; margin-bottom: 0.15rem; }
+.prose p { font-size: 10.5px; line-height: 1.5; margin-top: 0.35rem; margin-bottom: 0.35rem; }
+.prose li { font-size: 10.5px; line-height: 1.4; }
+.prose-xs p, .prose-xs li { font-size: 10px; line-height: 1.45; }
+.prose strong { color: #111827; }
+.prose table { font-size: 10px; }
+
+/* Tight thesis page: squeeze ~220mm of narrative into one A4 content area */
+.prose-thesis h1 { font-size: 13px; margin-top: 0.3rem; margin-bottom: 0.2rem; }
+.prose-thesis h2 { font-size: 11.5px; margin-top: 0.5rem; margin-bottom: 0.15rem; }
+.prose-thesis h3 { font-size: 10.5px; margin-top: 0.35rem; margin-bottom: 0.1rem; }
+.prose-thesis p { font-size: 9.5px; line-height: 1.4; margin-top: 0.2rem; margin-bottom: 0.2rem; }
+.prose-thesis li { font-size: 9.5px; line-height: 1.35; margin-top: 0.05rem; margin-bottom: 0.05rem; }
+.prose-thesis ul, .prose-thesis ol { margin-top: 0.15rem; margin-bottom: 0.25rem; padding-left: 1.1rem; }
+.prose-thesis hr { margin-top: 0.4rem; margin-bottom: 0.4rem; border-color: #E5E7EB; }
+.prose-thesis table { font-size: 9px; border-collapse: collapse; width: 100%; }
+.prose-thesis table th, .prose-thesis table td { padding: 2px 4px; border-bottom: 1px solid #F0EFED; vertical-align: top; }
+.prose-thesis table th { font-weight: 600; color: #6B7280; text-align: left; }
+.prose-thesis a { color: #2563EB; word-break: break-all; }
